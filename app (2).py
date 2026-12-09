@@ -153,7 +153,7 @@ st.markdown(
 )
 
 # --- Open the file and load the model ---
-with open("model(1).pkl", "rb") as file:
+with open("model.pkl", "rb") as file:
     bundle = pickle.load(file)
 
 loaded_model = bundle["model"]
